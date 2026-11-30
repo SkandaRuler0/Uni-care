@@ -27,7 +27,14 @@ body{background:var(--bg);color:var(--ink);font:14px/1.4 "Segoe UI",system-ui,sa
 <input id="q" placeholder="Find a building" aria-label="Find a building">
 <div id="list"></div>
 <div id="opt"><label><input type="checkbox" id="lab" checked> Show labels</label><div style="margin-top:6px;line-height:1.7"><span style="display:inline-block;width:18px;height:4px;background:#7a5a2e;vertical-align:middle"></span> Footpaths and steps<br><span style="display:inline-block;width:18px;height:4px;background:#aeb2c2;vertical-align:middle"></span> Roads<br><span style="display:inline-block;width:18px;height:4px;background:#8e5fc0;vertical-align:middle"></span> Metro (elevated)<br><span style="display:inline-block;width:10px;height:10px;background:#d23a2a;vertical-align:middle"></span> Main entrance</div></div></div>
-<div id="info"><b>Tap a building</b><span>Drag to rotate, scroll or pinch to zoom, right-drag to pan</span></div>
+<div id="info">    <a href="http://localhost/streetview/" target="_blank"
+       class="complaint-button">
+
+          View RVU Campus Map
+
+    </a> 
+ 
+ <b>Tap a building</b><span>Drag to rotate, scroll or pinch to zoom, right-drag to pan</span></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 var CAT={a:["Academic","#c9a878"],h:["Hostel","#c9704a"],f:["Facility","#5f97a8"],s:["Sports","#7fa86a"],e:["Food","#e0a030"],o:["Other building","#b9b2a4"]};
